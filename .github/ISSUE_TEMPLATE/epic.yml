@@ -35,7 +35,7 @@ body:
       description: Hvilke systemer forventes at blive integreret?
       options:
         - label: SBSYS
-          required: true
+          required: false
         - label: Nexus
           required: false
         - label: Delta
