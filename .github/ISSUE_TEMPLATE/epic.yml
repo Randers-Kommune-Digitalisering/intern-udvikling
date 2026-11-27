@@ -1,0 +1,36 @@
+name: Epic
+description: Projektbeskrivelse til Digitaliseringsoverblikket
+labels: ["epic"]
+body:
+  - type: textarea
+    id: beskrivelse
+    attributes:
+      label: Beskrivelse
+    validations:
+      required: true
+
+  - type: dropdown
+    id: persondata
+    attributes:
+      label: Behandling af persondata
+      description: Hvilke persondata forventes der at blive behandlet?
+      options:
+        - Ingen persondata
+        - Alm. persondata
+        - Følsom persondata
+    validations:
+      required: true
+
+  - type: textarea
+    id: persondata-bemaerkninger
+    attributes:
+      label: Yderligere bemærkninger om persondata
+    validations:
+      required: false
+
+  - type: input
+    id: kontaktperson
+    attributes:
+      label: Kontaktperson
+    validations:
+      required: true
