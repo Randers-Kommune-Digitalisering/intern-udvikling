@@ -24,7 +24,55 @@ body:
   - type: textarea
     id: persondata-bemaerkninger
     attributes:
-      label: Yderligere bemærkninger om persondata
+      label: Yderligere bemærkninger vedr. behandling af persondata
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: systemintegration
+    attributes:
+      label: Systemintegration
+      description: Hvilke systemer forventes at blive integreret?
+      options:
+        - label: SBSYS
+          required: true
+        - label: Nexus
+          required: false
+        - label: Delta
+          required: false
+        - label: Email (IMAP)
+          required: false
+        - label: TopDesk
+          required: false
+        - label: SD Løn
+          required: false
+        - label: SD Personale
+          required: false
+        - label: X-Flow
+          required: false
+        - label: Adressevælger
+          required: false
+        - label: Datafordeleren
+          required: false
+        - label: Azure / MS Foundry
+          required: false
+        - label: M635 / SharePoint
+          required: false
+        - label: Novax
+          required: false
+        - label: GIS
+          required: false
+        - label: Diverse SQL - beskriv venligst ..
+          required: false
+        - label: Diverse SFTP - beskriv venligst ..
+          required: false
+        - label: Andet - beskriv venligst ..
+          required: false
+
+  - type: textarea
+    id: systemintegration-bemaerkninger
+    attributes:
+      label: Yderligere bemærkninger vedr. forventede systemintegrationer
     validations:
       required: false
 
