@@ -54,13 +54,17 @@ body:
           required: false
         - label: Datafordeleren
           required: false
+        - label: Virk CVR
+          required: false
         - label: Azure / MS Foundry
           required: false
         - label: M635 / SharePoint
           required: false
         - label: Novax
           required: false
-        - label: GIS
+        - label: GIS Postgres
+          required: false
+        - label: X-Flow
           required: false
         - label: Diverse SQL - beskriv venligst ..
           required: false
