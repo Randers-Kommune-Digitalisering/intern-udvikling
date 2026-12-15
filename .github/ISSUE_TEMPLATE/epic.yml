@@ -6,6 +6,7 @@ body:
     id: beskrivelse
     attributes:
       label: Beskrivelse
+      description: Formål, behov, forudsætninger og tilgang til løsningen.
     validations:
       required: true
 
@@ -34,41 +35,53 @@ body:
       label: Systemintegration
       description: Hvilke systemer forventes at blive integreret?
       options:
-        - label: SBSYS
+        - label: Adressevælger
           required: false
-        - label: Nexus
+        - label: Azure / MS Foundry
+          required: false
+        - label: Dalux
+          required: false
+        - label: Datafordeleren
           required: false
         - label: Delta
           required: false
         - label: Email (IMAP)
           required: false
-        - label: TopDesk
+        - label: GIS Postgres
+          required: false
+        - label: Insubiz
+          required: false
+        - label: Jobindsats
+          required: false
+        - label: M635 / SharePoint
+          required: false
+        - label: Nexus
+          required: false
+        - label: Novax
+          required: false
+        - label: SBSYS
           required: false
         - label: SD Løn
           required: false
         - label: SD Personale
           required: false
-        - label: X-Flow
+        - label: Serviceplatformen (specificér nedenfor)
           required: false
-        - label: Adressevælger
+        - label: SignFlow
           required: false
-        - label: Datafordeleren
+        - label: TopDesk
           required: false
         - label: Virk CVR
           required: false
-        - label: Azure / MS Foundry
+        - label: X-Flow
           required: false
-        - label: M635 / SharePoint
+        - label: Zylinc
           required: false
-        - label: Novax
+        - label: Diverse SQL (specificér nedenfor)
           required: false
-        - label: GIS Postgres
+        - label: Diverse SFTP (specificér nedenfor)
           required: false
-        - label: Diverse SQL - beskriv venligst ..
-          required: false
-        - label: Diverse SFTP - beskriv venligst ..
-          required: false
-        - label: Andet - beskriv venligst ..
+        - label: Andet  (specificér nedenfor)
           required: false
 
   - type: textarea
