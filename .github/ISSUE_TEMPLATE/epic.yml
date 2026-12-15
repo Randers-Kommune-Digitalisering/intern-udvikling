@@ -45,7 +45,9 @@ body:
           required: false
         - label: Delta
           required: false
-        - label: Email (IMAP)
+        - label: Email IMAP (læseadgang)
+          required: false
+        - label: Email SMTP (afsendelse)
           required: false
         - label: GIS Postgres
           required: false
